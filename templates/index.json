@@ -43,6 +43,7 @@
       "blocks": {
         "slide_LzzWzz": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Banniere_WCQ_Rennes_2026.jpg",
             "image_overlay_opacity": 0,
@@ -61,6 +62,7 @@
         },
         "slide_x6dDMH": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Banniere_Riftbound_Radiance_Vendetta.jpg",
             "image_overlay_opacity": 0,
