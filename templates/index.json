@@ -38,6 +38,35 @@
         "padding_bottom": 20
       }
     },
+    "featured_collection_qiVMje": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "box-de-noel",
+        "products_to_show": 25,
+        "title": "🏷️Box de Noël",
+        "heading_size": "h1",
+        "description": "<p>Retrouvez vos univers préférés directement en box ! Parfait pour offrir à vos proches fans de TCG !</p>",
+        "show_description": false,
+        "description_style": "subtitle",
+        "columns_desktop": 3,
+        "enable_desktop_slider": true,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
     "slideshow_QDaXDC": {
       "type": "slideshow",
       "blocks": {
@@ -509,6 +538,7 @@
   },
   "order": [
     "featured_collection_WJnycx",
+    "featured_collection_qiVMje",
     "slideshow_QDaXDC",
     "custom_liquid_hN8HqR",
     "multicolumn_dLiBha",
